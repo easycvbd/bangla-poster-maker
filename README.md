@@ -26,7 +26,7 @@
 হ্যাঁ, মোবাইল ও কম্পিউটার দুটোতেই ব্রাউজারে তৈরি করা যায়।
 
 **ছবির background মুছতে আলাদা টুল লাগবে?**
-পোস্টার মেকারের ভেতরেই AI cutout আছে; আলাদা কাজে [Background Remover](https://easycvbd.com/tools/background-remover.php) ব্যবহার করুন।
+পোস্টার মেকারের ভেতরেই AI cutout আছে; আলাদা কাজে [Background Remover](https://easycvbd.com/tools/image-bg-remover.php) ব্যবহার করুন।
 
 ---
 
